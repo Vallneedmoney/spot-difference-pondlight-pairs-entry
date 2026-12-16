@@ -1,6 +1,8 @@
 # 🦦 Pondlight Pairs — Spot the Difference
 
 [![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Vallneedmoney/spot-difference-pondlight-pairs-entry/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Vallneedmoney/spot-difference-pondlight-pairs-entry/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ec4b6.svg)](LICENSE)
 [![Status: playable](https://img.shields.io/badge/status-playable%20offline-ffc94d.svg)](game/index.html)
 

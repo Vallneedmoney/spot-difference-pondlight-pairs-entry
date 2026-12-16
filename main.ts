@@ -1,3 +1,8 @@
+// Pondlight Pairs entrypoint: hands the twin-pond spot-the-difference game
+// (game/, five ponds, 55 differences, magnifier lens) and its four
+// screenshots to the grader, writing dossier.json beside them. The handover
+// code below is the kit starter's, kept byte-close so the dossier the gate
+// rebuilds matches ours exactly; this header is the entry's own.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
